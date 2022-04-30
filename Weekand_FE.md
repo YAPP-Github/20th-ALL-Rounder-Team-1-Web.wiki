@@ -1,5 +1,6 @@
 Weekand FE팀의 위키 페이지입니다.
 이곳에서 우리의 약속과 기술을 정리해 나갑니다.
+이수동(팀장), 장동균(팀원)
 
 ### 약속
 [컨벤션](https://github.com/YAPP-Github/20th-ALL-Rounder-Team-1-Web/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
